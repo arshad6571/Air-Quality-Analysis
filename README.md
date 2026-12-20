@@ -1,13 +1,13 @@
 **Air Quality Analysis Dashboard**
 
--Project Overview
+Project Overview
 The Air Quality Analysis Dashboard is an interactive Power BI report designed to explore air pollution indicators across cities and over time. It brings pollutant measurements and the Air Quality Index (AQI) into one visual report to make patterns and city-level comparisons easier to understand.
 
 The report uses fields including PM2.5, PM10, NO, NO2, NOx, NH3, CO, SO2, O3, Benzene, Toluene, Xylene, AQI, and AQI_Bucket.
 
 **Business Problem**
 
--Air-quality datasets can contain many pollutant measurements and records across different cities and dates. Reviewing these records in a raw table makes it difficult to quickly:
+Air-quality datasets can contain many pollutant measurements and records across different cities and dates. Reviewing these records in a raw table makes it difficult to quickly:
 - Compare pollution levels between cities.
 - Understand how pollutant measurements vary.
 - Review AQI patterns over time.
@@ -16,7 +16,7 @@ The report uses fields including PM2.5, PM10, NO, NO2, NOx, NH3, CO, SO2, O3, Be
 
 **Project Solution**
 
--I developed an interactive Power BI dashboard that summarizes key pollutant measures and presents city comparisons, time trends, and geographical context in a single report.
+I developed an interactive Power BI dashboard that summarizes key pollutant measures and presents city comparisons, time trends, and geographical context in a single report.
 
 The dashboard helps users explore the available air-quality data visually instead of relying only on raw rows and columns.
 Dashboard Features
@@ -45,12 +45,10 @@ Tools & Technologies
 
 **- Microsoft Power BI**
 
-- Power Query (if used for data preparation)
-- DAX (if used for measures or calculations)
+- Power Query 
+- DAX 
 - Data visualization
-- Data cleaning and transformation (where applied)
-Keep only the tools and techniques you actually used in the final project.
-
+- Data cleaning and transformation
 
 **Author** 
 
